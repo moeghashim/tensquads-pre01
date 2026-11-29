@@ -11,11 +11,11 @@
 		"test": "node --experimental-strip-types test/run.ts"
 	},
 	"dependencies": {
-		"@boatdev/sdk": "1.13.0",
+		"@boatdev/sdk": "1.13.1",
 		"@cloudflare/puppeteer": "1.1.0",
-		"@electric-sql/pglite": "0.5.14",
-		"@neondatabase/serverless": "1.2.0",
-		"@noble/hashes": "2.2.0",
+		"@electric-sql/pglite": "0.6.0",
+		"@neondatabase/serverless": "1.2.1",
+		"@noble/hashes": "2.4.0",
 		"@tensquads/domain": "*",
 		"@tensquads/kernel": "*",
 		"@tensquads/squadmates": "*",
